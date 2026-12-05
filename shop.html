@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shop | Our Store</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Ember & Oak</a>
+
+            <div class="nav-links">
+                <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+                <a href="index.html">Home</a>
+                <a href="shop.html">shop</a>
+            </div>
+        </nav>
+    </header>
+   
+    <main>
+        <section class="shop-intro">
+            <h1>Explore Our Collection</h1>
+            <p>Discover pieces made for everyday living.</p>
+        </section>
+        <section class="shop-products">
+            <h2>All Products</h2>
+            
+           <div class="category-filters">
+            <button class="category-btn active" data-category="all">All</button>
+            <button class="category-btn" data-category="clothing">Clothing</button>
+            <button class="category-btn" data-category="footwear">Footwear</button>
+            <button class="category-btn" data-category="bags">Bags</button>
+            <button class="category-btn" data-category="accessories">Accessories</button>
+           </div>
+            <div class="product-grid">
+
+                <div class="product-card" data-category="accessories">
+                    <div class="product-image">
+                        <img src="images/midnight-chain-set.jpg" alt="Midnight Chain Set">
+                    </div>
+                    <h3>Midnight Chain Set</h3>
+                    <p>GHS 120</p>
+
+                   <div class="product-options">
+                    <div class="option-group">
+                         <label>Size:</label>
+                         <select class="product-size">
+                             <option value="One Size">One Size</option>
+                       
+                         </select>
+                    </div>
+
+                    <div class="option-group">
+                        <label>Colour</label>
+                    <select class="product-color">
+                        <option value="Silver">Silver</option>
+                        <option value="Gold">Gold</option>
+                        <option value="Rose Gold">Rose Gold</option>
+                        <option value="Black">Black</option>
+                    </select>
+                    <button>Add to Cart</button>
+                    </div>
+                   </div>
+
+                    
+                </div>
+
+                <div class="product-card" data-category="footwear">
+                    <div class="product-image">
+                        <img src="images/emerald-royal-runner.jpg" alt="Emerald Royal Runner">
+                    </div>
+                    <h3>Emerald Royal Runner</h3>
+                    <p>GHS 350</p>
+
+                    <div class="product-options">
+                    <div class="option-group">
+
+                    <label>Size</label>
+                    <select class="product-size">
+                        <option value="40">40</option>
+                        <option value="41">41</option>
+                        <option value="42">42</option>
+                        <option value="43">43</option>
+                        <option value="44">44</option>
+                        <option value="45">45</option>
+                    </select>
+                    </div>
+
+                    <div class="option-group">
+                    <label>Colour:</label>
+                    <select class="product-color">
+                        <option value="Emerald Green">Emerald Green </option>
+                        <option value="Emerald White">Emerald White</option>
+                        <option value="Emerald Black">Emerald Black</option>
+                        <option value="Emerald Grey">Emerald Grey</option>
+                    </select>
+                    
+                    
+                    <button>Add to Cart</button>
+                    </div>
+                    </div>
+
+                </div>
+
+                <div class="product-card" data-category="footwear">
+                    <div class="product-image">
+                        <img src="images/shadow-flex-runner.jpg" alt="Shadow Flex Runner">
+                    </div>
+
+                    <h3>Shadow Flex Runner</h3>
+                    <p>GHS 380</p>
+                    <div class="product-options">
+                    <div class="option-group">
+
+                    <label>Size:</label>
+                    <select class="product-size">
+                        <option value="39">39</option>
+                        <option value="41">41</option>
+                        <option value="42">42</option>
+                        <option value="43">43</option>
+                        <option value="46">46</option>
+                    </select>
+                    </div>
+
+                    <div class="option-group">
+
+                    <label>Colour:</label>
+                    <select class="product-color">
+                        <option value="Black">Black</option>
+                        <option value="Grey">Grey</option>
+                        <option value="White">White</option>
+                    </select>
+
+                    <button>Add to Cart</button>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="footwear">
+                    <div class="product-image">
+                        <img src="images/black-onyx-loafers.jpg" alt="Black Onyx Loafers">
+                    </div>
+                    <h3>Black Onyx Loafers</h3>
+                    <p>GHS 300</p>
+
+                     <div class="product-options">
+                    <div class="option-group">
+
+                    <label>Size:</label>
+                    <select class="product-size">
+                        <option value="35">35</option>
+                        <option value="39">39</option>
+                        <option value="43">43</option>
+                        <option value="44">44</option>
+                    </select>
+                    </div>
+                     <div class="option-group">
+
+                    <label>Colour:</label>
+                    <select class="product-color">
+                        <option value="Black">Black</option>
+                        <option value="Brown">Brown</option>
+                        <option value="Dark Brown">Dark Brown</option>
+                        <option value="Burgundy">Burgundy</option>
+                    </select>
+
+                    <button>Add to Cart</button>
+                    </div>
+                    </div>
+                </div>
+
+                 <div class="product-card" data-category="accessories">
+                    <div class="product-image">
+                        <img src="images/3-pack-solid-color-baseball-caps.jpg" alt="Three-pack solid colour baseball caps">
+                    </div>
+                    <h3>Solid Colour Baseball Caps (3-pack)</h3>
+                    <p>GHS 150</p>
+
+                    <div class="product-options">
+                    <div class="option-group">
+
+                    <label> Size:</label>
+                    <select class="product-size">
+                        <option value="One Size">One Size</option>
+                    </select>
+                    </div>
+                    <div class="option-group">
+
+                    <label>Colour:</label>
+                    <select class="product-color">
+                        <option value="Black">Black</option>
+                        <option value="Red">Red</option>
+                        <option value="White">White</option>
+                    </select>
+
+                    <button>Add to Cart</button>
+                    </div>
+                    </div>
+                </div>
+
+                 <div class="product-card" data-category="clothing">
+                    <div class="product-image">
+                        <img src="images/4-pack-casual-jackets.jpg" alt="Four-pack casual jackets">
+                    </div>
+                    <h3>Casual Jackets</h3>
+                    <p>GHS 450</p>
+
+                    <div class="product-options">
+                    <div class="option-group">
+
+
+                    <label> Size:</label>
+                    <select class="product-size">
+                        <option value="S">S</option>
+                        <option value="M">M</option>
+                        <option value="L">L</option>
+                        <option value="XL">XL</option>
+                        <option value="XXL">XXL</option>
+                    </select>
+                    </div>
+                     <div class="option-group">
+
+                    <label>Colour:</label>
+                    <select class="product-color">
+                        <option value="Blue">Blue</option>
+                        <option value="Red">Red</option>
+                        <option value="Black">Black</option>
+                        
+                    </select>
+
+                    <button>Add to Cart</button>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="bags">
+                    <div class="product-image">
+                        <img src="images/black-designer-style-crossbody-bag.jpg" alt="Designer crossbody bag">
+                    </div>
+                    <h3>Designer Crossbody Bag</h3>
+                    <p>GHS 220</p>
+
+                     <div class="product-options">
+                    <div class="option-group">
+
+                    <label> Size:</label>
+                    <select class="product-size">
+                        <option value="One Size">One Size</option>
+                        
+                    </select>
+                    </div>
+                    <div class="option-group">
+
+                    <label>Colour:</label>
+                    <select class="product-color">
+                        <option value="Violet">Violet   </option>
+                        <option value="Red">Red</option>
+                        <option value="Black">Black</option>
+                        
+                    </select>
+
+                    <button>Add to Cart</button>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="clothing">
+                    <div class="product-image">
+                        <img src="images/black-fleece-lined-trucker-jacket.jpg" alt="Black fleece-lined trucker jacket">
+                    </div>
+                    <h3>Black Fleece-lined Trucker Jacket</h3>
+                    <p>GHS 280</p>
+
+                     <div class="product-options">
+                    <div class="option-group">
+
+                    <label> Size:</label>
+                    <select class="product-size">
+                        <option value="S">S</option>
+                        <option value="M">M</option>
+                        <option value="XXL">XXL</option>
+                    </select>
+                    </div>
+                     <div class="option-group">
+
+                    <label>Colour:</label>
+                    <select class="product-color">
+                        <option value="White">White</option>
+                        <option value="Green">Green</option>
+                        <option value="Black">Black</option>
+                        
+                    </select>
+
+                    <button>Add to Cart</button>
+                    </div>
+                    </div>
+                </div>
+
+                 <div class="product-card" data-category="clothing">
+                    <div class="product-image">
+                        <img src="images/black-graphic-zip-up-hoodie.jpg" alt="Black graphic zip-up hoodie">
+                    </div>
+                    <h3>Black Graphic Zip-up Hoodie</h3>
+                    <p>GHS 250</p>
+
+                    <div class="product-options">
+                    <div class="option-group">
+
+                    <label> Size:</label>
+                    <select class="product-size">
+                        
+                        <option value="M">M</option>
+                        <option value="L">L</option>
+                        <option value="XXL">XXL</option>
+                    </select>
+                    </div>
+                    <div class="option-group">
+
+
+                    <label>Colour:</label>
+                    <select class="product-color">
+                        
+                        <option value="Green">Green</option>
+                        <option value="Black">Black</option>
+                        
+                    </select>
+
+                    <button>Add to Cart</button>
+                    </div>
+                    </div>
+                </div>
+
+                 <div class="product-card" data-category="clothing">
+                    <div class="product-image">
+                        <img src="images/black-palazzo-pants.jpg" alt="Black palazzo pants">
+                    </div>
+                    <h3>Black Palazzo Pants</h3>
+                    <p>GHS 220</p>
+
+                     <div class="product-options">
+                    <div class="option-group">
+
+
+                    <label> Size:</label>
+                    <select class="product-size">
+                        
+                        <option value="M">M</option>
+                        <option value="L">L</option>
+                        <option value="XXL">XXL</option>
+                    </select>
+                    </div>
+                     <div class="option-group">
+
+                    <label>Colour:</label>
+                    <select class="product-color">
+                        <option value="Brown">Brown</option>
+                        <option value="Green">Green</option>
+                        <option value="Black">Black</option>
+                        
+                    </select>
+
+                    <button>Add to Cart</button>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="clothing">
+                    <div class="product-image">
+                        <img src="images/blue-camo-hoodie.jpg" alt="Blue camo hoodie">
+                    </div>
+                    <h3>Blue Camo Hoodie</h3>
+                    <p>GHS 250</p>
+
+                    <div class="product-options">
+                    <div class="option-group">
+
+
+                    <label> Size:</label>
+                    <select class="product-size">
+                        
+                        <option value="S">S</option>
+                        <option value="L">L</option>
+                        <option value="XL">XL</option>
+                        <option value="XXL">XXL</option>
+                    </select>
+                    </div>
+                     <div class="option-group">
+
+
+                    <label>Colour:</label>
+                    <select class="product-color">
+                        <option value="Blue Camouflage">Blue Camouflage</option>
+                        
+                    </select>
+
+                    <button>Add to Cart</button>
+                    </div>
+                    </div>
+                </div>
+
+                 <div class="product-card" data-category="clothing">
+                    <div class="product-image">
+                        <img src="images/blue-chunky-knit-turtleneck-sweater.jpg" alt="Blue chunky knit turtleneck sweater">
+                    </div>
+                    <h3>Blue chunky Knit Turtleneck Sweater</h3>
+                    <p>GHS 280</p>
+
+                    <div class="product-options">
+                    <div class="option-group">
+
+
+                    <label> Size:</label>
+                    <select class="product-size">
+                        
+                        <option value="S">S</option>
+                        <option value="M">M</option>
+                        <option value="L">L</option>
+                        <option value="XL">XL</option>
+                        <option value="XXL">XXL</option>
+                    </select>
+                    </div>
+                     <div class="option-group">
+
+
+
+                    <label>Colour:</label>
+                    <select class="product-color">
+                        <option value="Blue">Blue</option>
+                        
+                    </select>
+
+                    <button>Add to Cart</button>
+                    </div>
+                    </div>
+                </div>
+
+                 <div class="product-card" data-category="clothing">
+                    <div class="product-image">
+                        <img src="images/blue-pullover-hoodie.jpg" alt="Blue pullover hoodie">
+                    </div>
+                    <h3>Blue Pullover Hoodie</h3>
+                    <p>GHS 250</p>
+
+                    <div class="product-options">
+                    <div class="option-group">
+
+
+                    <label> Size:</label>
+                    <select class="product-size">
+                        
+                        <option value="S">S</option>
+                        <option value="M">M</option>
+                        <option value="L">L</option>
+                        <option value="XL">XL</option>
+                        <option value="XXL">XXL</option>
+                    </select>
+                    </div>
+                    <div class="option-group">
+
+                    <label>Colour:</label>
+                    <select class="product-color">
+                        <option value="Blue">Blue</option>
+                        <option value="Cream">Cream</option>
+                        <option value="Grey">Grey</option>
+                        
+                    </select>
+
+                    <button>Add to Cart</button>
+                    </div>
+                    </div>
+                </div>
+
+                 <div class="product-card" data-category="clothing">
+                    <div class="product-image">
+                        <img src="images/blue-single-breasted-blazer.jpg" alt="Blue single breasted blazer">
+                    </div>
+                    <h3>Blue Single Breasted Blazer</h3>
+                    <p>GHS 380</p>
+
+                    <div class="product-options">
+                    <div class="option-group">
+
+                    <label> Size:</label>
+                    <select class="product-size">
+                        
+                        <option value="S">S</option>
+                        <option value="M">M</option>
+                        <option value="L">L</option>
+                        <option value="XL">XL</option>
+                        <option value="XXL">XXL</option>
+                    </select>
+                    </div>
+                    <div class="option-group">
+
+
+                    <label>Colour:</label>
+                    <select class="product-color">
+                        <option value="Orange">Orange</option>
+                        <option value="Cream">Cream</option>
+                        <option value="Grey">Grey</option>
+                        
+                    </select>
+
+                    <button>Add to Cart</button>
+                    </div>
+                    </div>
+                </div>
+
+                 <div class="product-card" data-category="bags">
+                    <div class="product-image">
+                        <img src="images/blue-top-handle-bag-withfloral-print.png" alt="Blue floral print top-handle bag">
+                    </div>
+                    <h3>Blue Floral Print Top-handle Bag</h3>
+                    <p>GHS 300</p>
+
+                     <div class="product-options">
+                    <div class="option-group">
+
+
+                    <label> Size:</label>
+                    <select class="product-size">
+                        
+                       
+                        <option value="XL">XL</option>
+                        <option value="XXL">XXL</option>
+                    </select>
+                    </div>
+                     <div class="option-group">
+
+
+                    <label>Colour:</label>
+                    <select class="product-color">
+                       
+                        <option value="Cream">Cream</option>
+                        <option value="Grey">Grey</option>
+                        
+                    </select>
+
+                    <button>Add to Cart</button>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="clothing">
+                    <div class="product-image">
+                        <img src="images/brown-drawstring-hooded-jacket.jpg" alt="Brown drawstring hooded jacket">
+                    </div>
+                    <h3>Brown Drawstring Hooded Jacket</h3>
+                    <p>GHS 300</p>
+
+                    
+                     <div class="product-options">
+                    <div class="option-group">
+
+
+                    <label> Size:</label>
+                    <select class="product-size">
+                        <option value="M">M</option>
+                       
+                        <option value="XL">XL</option>
+                        <option value="XXL">XXL</option>
+                    </select>
+                    </div>
+                    <div class="option-group">
+
+                    <label>Colour:</label>
+                    <select class="product-color">
+                        <option value="Brown">Brown</option>
+
+                        
+                    </select>
+
+                    <button>Add to Cart</button>
+                    </div>
+                    </div>
+                </div>
+
+                 <div class="product-card" data-category="clothing">
+                    <div class="product-image">
+                        <img src="images/cream-red-patterned-sweater.jpg" alt="Cream and red patterned sweater">
+                    </div>
+                    <h3>Cream and Red Patterned Sweater</h3>
+                    <p>GHS 280</p>
+
+                    <div class="product-options">
+                    <div class="option-group">
+
+                    <label> Size:</label>
+                    <select class="product-size">
+                        <option value="M">M</option>
+                       
+                        <option value="XL">XL</option>
+                        <option value="XXL">XXL</option>
+                    </select>
+                    </div>
+                     <div class="option-group">
+
+
+                    <label>Colour:</label>
+                    <select class="product-color">
+                        <option value="Cream and Red">Cream and Red</option>
+
+                        
+                    </select>
+
+                    <button>Add to Cart</button>
+                    </div>
+                    </div>
+                </div>
+
+                 <div class="product-card" data-category="accessories">
+                    <div class="product-image">
+                        <img src="images/floral-turban-head-wrap-set.jpg" alt="Floral turban headwrap set">
+                    </div>
+                    <h3>Floral Turban Headwrap Set</h3>
+                    <p>GHS 180</p>
+                    <div class="product-options">
+                    <div class="option-group">
+
+                    <label> Size:</label>
+                    <select class="product-size">
+                        <option value="One Size">One Size</option>
+                       
+                        
+                    </select>
+                    </div>
+                    <div class="option-group">
+
+
+                    <label>Colour:</label>
+                    <select class="product-color">
+                        <option value="Mixed Colours">Mixed Colours</option>
+
+                        
+                    </select>
+
+                    <button>Add to Cart</button>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="clothing">
+                    <div class="product-image">
+                        <img src="images/high-waist-brown-palazzo-pants.jpg" alt="High-waist brown palazzo pants">
+                    </div>
+                    <h3>High-waist Brown Palazzo Pants</h3>
+                    <p>GHS 230</p>
+
+                     <div class="product-options">
+                    <div class="option-group">
+
+
+                    <label> Size:</label>
+                    <select class="product-size">
+                        <option value="S">S</option>
+                        <option value="M">M</option>
+                       
+                        
+                    </select>
+                    </div>
+                    <div class="option-group">
+
+
+                    <label>Colour:</label>
+                    <select class="product-color">
+                        <option value="Brown">Brown</option>
+
+                        
+                    </select>
+
+                    <button>Add to Cart</button>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="clothing">
+                    <div class="product-image">
+                        <img src="images/high-waist-straight-Jeans.jpg" alt="High-waist straight jeans">
+                    </div>
+                    <h3>High-waist Straight Jeans</h3>
+                    <p>GHS 250</p>
+                      <div class="product-options">
+                    <div class="option-group">
+
+                    <label> Size:</label>
+                    <select class="product-size">
+                        <option value="28">28</option>
+                        <option value="30">30</option>
+                        <option value="35">35</option>
+                        <option value="39">39</option>
+                        <option value="41">41</option>
+                        <option value="42">42</option>
+                       
+                        
+                    </select>
+                    </div>
+                     <div class="option-group">
+                    
+
+                    <label>Colour:</label>
+                    <select class="product-color">
+                        <option value="Light BLue">Light Blue</option>
+
+                        
+                    </select>
+
+                    <button>Add to Cart</button>
+                    </div>
+                    </div>
+                </div>
+
+                 <div class="product-card" data-category="accessories">
+                    <div class="product-image">
+                        <img src="images/3-pack-letter-print-snapback-caps.jpg" alt="3-Pack Letter Print Snapback Caps">
+                    </div>
+                    <h3>3-Pack Letter Print Snapback Caps</h3>
+                    <p>GHS 150</p>
+                     <div class="product-options">
+                    <div class="option-group">
+
+                    <label> Size:</label>
+                    <select class="product-size">
+                        <option value="M">M</option>
+                       
+                       
+                        
+                    </select>
+                    </div>
+                    <div class="option-group">
+
+                    <label>Colour:</label>
+                    <select class="product-color">
+                        <option value="Light BLue">Light Blue</option>
+                        <option value="Yellow">Yellow</option>
+                        <option value="Indigo">Indigo</option>
+
+                        
+                    </select>
+
+                    <button>Add to Cart</button>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="clothing">
+                    <div class="product-image">
+                        <img src="images/hot-pink-oversized-hoodie.jpg" alt="Hot Pink Oversized Hoodie">
+                    </div>
+                    <h3>Hot Pink Oversized Hoodie</h3>
+                    <p>GHS 250</p>
+                    
+
+                  
+
+                    <button>Add to Cart</button>
+                </div>
+
+                
+                <div class="product-card" data-category="accessories">
+                    <div class="product-image">
+                        <img src="images/multi-color-baseball-caps-collection.jpg" alt="Multi-color Baseball Caps Collection">
+                    </div>
+                    <h3>Multi-color Baseball Caps Collection</h3>
+                    <p>GHS 180</p>
+
+                  
+
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="bags">
+                    <div class="product-image">
+                        <img src="images/pink-top-handle-handbag-with-wallet.jpg" alt="Pink Top-handle Handbag with Wallet">
+                    </div>
+                    <h3>Pink Top-handle Handbag with Wallet</h3>
+                    <p>GHS 180</p>
+
+                  
+
+                    <button>Add to Cart</button>
+                </div>
+
+                 <div class="product-card" data-category="clothing">
+                    <div class="product-image">
+                        <img src="images/plain-grey-crew-neck-t-shirt.jpg" alt="Plain Grey-Neck T-Shirt">
+                    </div>
+                    <h3>Plain Grey-Neck T-Shirt</h3>
+                    <p>GHS 150</p>
+
+                    <div class="product-options">
+                    <div class="option-group">
+
+                    
+
+                    <label> Size:</label>
+                    <select class="product-size">
+                        
+                        <option value="S">S</option>
+                        <option value="M">M</option>
+                        <option value="L">L</option>
+                        <option value="XL">XL</option>
+                        <option value="XXL">XXL</option>
+                    </select>
+                    </div>
+                     <div class="option-group">
+
+
+                    <label>Colour:</label>
+                    <select class="product-color">
+                        <option value="Orange">Orange</option>
+                        <option value="Cream">Cream</option>
+                        <option value="Grey">Grey</option>
+                        
+                    </select>
+
+                    <button>Add to Cart</button>
+                    </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </section>
+</main>
+<script src="css/js/cart.js"></script>
+<script src="css/js/shop.js"></script>
+<footer class="site-footer">
+    <p>© 2026 Ember & Oak, All rights reserved.</p>shirt
+     <p class="project-notice">
+        <p><strong>PROJECT DEMONSTRATION ONLY:</strong> This website was created for educational purposes. It is not a real online store. Products, prices, orders and payments are for demonstration only. No actual purchases or financial transactions can be made.</p>
+     </p>
+</footer>
+</body>
+</html>

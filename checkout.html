@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Ember & oak</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h2>Ember & Oak</h2>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+            </div>
+        </nav>
+    </header>
+    
+    <main>
+        <section class="checkout-section">
+            <h1>Checkout</h1>
+            <p>Complete your details to continue with order.</p>
+            <form class="checkout-form">
+
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" placeholder="Enter your full name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="Enter your phone number" required>
+
+                <label for="address">Delivery Address</label>
+                <textarea id="address" placeholder="Enter your delivery address" required></textarea>
+                <button type="submit" class="checkout-submit">
+                    Continue to Payment
+                </button>
+            </form>
+            <div class="order-summary">
+                <h2>Order Summary</h2>
+
+                <div id="checkout-items"></div>
+
+                <h3>Total: <span id="checkout-total">GHS 0</span></h3>
+            </div>
+            <div class="payment-section" id="payment-section" style="display: none;">
+                <h2>Demo Payment</h2>
+                <p>This is a stimulated payment for demonstration purposes only. No real money will be charged.</p>
+
+                <button type="button" id="confirm-payment">
+                    Confirm Demo Payment
+                </button>
+            </div>
+            <div id="order-success" style="display: none;">
+                <h2>Order Successful!</h2>
+                <p>This is a demo order. No real payment was made.</p>
+                <p>Thank you for testing Ember & Oak.</p>
+            </div>
+        </section>
+    </main>
+    
+<script src="css/js/cart.js"></script>
+<script src="css/js/checkout.js"></script>
+<footer class="site-footer">
+    <p>© 2026 Ember & Oak, All rights reserved.</p>
+     <p class="project-notice">
+        
+            <strong>PROJECT DEMONSTRATION ONLY:</strong> This website was created for educational purposes. 
+            It is not a real online store. Products, prices, orders and payments are for demonstration only.
+            No actual purchases or financial transactions can be made.
+     </p>
+</footer>
+</body>
+</html>
+
+

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ember & oak | Shopping Cart</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Ember & Oak</a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+            </div>
+        </nav>
+    </header>
+   
+    <main>
+        <section class="cart-section">
+            <h1>Your Shopping Cart</h1>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <h2>Total: <span id="cart-total">GHS 0</span></h2>
+            </div>
+            <a href="shop.html" class="continue-shopping">Continue Shopping</a>
+            <a href="checkout.html" class="checkout-btn">
+                Proceed to checkout
+            </a>
+        </section>
+    </main>
+    
+<script src="css/js/cart.js"></script>
+<footer class="site-footer">
+    <p>© 2026 Ember & Oak, All rights reserved.</p>
+     <p class="project-notice">
+        <p><strong>PROJECT DEMONSTRATION ONLY:</strong> This website was created for educational purposes. No actual purchases or financial transactions can be made.</p>
+     </p>
+</footer>
+</body>
+</html>
